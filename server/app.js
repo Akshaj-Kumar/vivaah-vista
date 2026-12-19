@@ -8,6 +8,8 @@ const rateLimit = require('express-rate-limit');
 const mongoose = require('mongoose');
 const connectDB = require('./config/db');
 const Destination = require('./models/Destination');
+const State = require('./models/State');
+const { seedDatabase } = require('./seed/seedAll');
 
 const app = express();
 
@@ -25,18 +27,37 @@ app.use(express.json({ limit: '5mb' }));
 app.use(express.urlencoded({ extended: true }));
 app.use(morgan('dev'));
 
-// Ensure MongoDB connection per serverless invocation
+// Ensure MongoDB connection + auto-seed empty cloud DB on first serverless request
 let dbPromise = null;
+let autoSeedDone = false;
+let seedPromise = null;
+
 app.use(async (req, res, next) => {
-  if (mongoose.connection.readyState === 1) return next();
   try {
-    if (!dbPromise) {
-      dbPromise = connectDB().catch((err) => {
-        dbPromise = null;
-        throw err;
-      });
+    if (mongoose.connection.readyState !== 1) {
+      if (!dbPromise) {
+        dbPromise = connectDB().catch((err) => {
+          dbPromise = null;
+          throw err;
+        });
+      }
+      await dbPromise;
     }
-    await dbPromise;
+    if (!autoSeedDone) {
+      if (!seedPromise) {
+        seedPromise = (async () => {
+          const count = await State.countDocuments();
+          if (count === 0) {
+            await seedDatabase({ reset: false });
+          }
+          autoSeedDone = true;
+        })().catch((err) => {
+          seedPromise = null;
+          throw err;
+        });
+      }
+      await seedPromise;
+    }
     next();
   } catch (err) {
     next(err);
