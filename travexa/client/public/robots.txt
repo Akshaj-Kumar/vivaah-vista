@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /partner/dashboard
+Disallow: /dashboard/
+Sitemap: https://travexa.travel/sitemap.xml

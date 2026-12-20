@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://travexa.travel/</loc><priority>1.0</priority></url>
+  <url><loc>https://travexa.travel/flights</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/hotels</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/trains</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/buses</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/cabs</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/packages</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/trip-planner</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/activities</loc><priority>0.8</priority></url>
+  <url><loc>https://travexa.travel/cruises</loc><priority>0.8</priority></url>
+  <url><loc>https://travexa.travel/insurance</loc><priority>0.8</priority></url>
+  <url><loc>https://travexa.travel/visa-assistance</loc><priority>0.8</priority></url>
+  <url><loc>https://travexa.travel/destinations</loc><priority>0.9</priority></url>
+  <url><loc>https://travexa.travel/about</loc><priority>0.6</priority></url>
+  <url><loc>https://travexa.travel/contact</loc><priority>0.6</priority></url>
+</urlset>
