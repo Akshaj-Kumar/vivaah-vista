@@ -10,6 +10,7 @@ import { connectDB, getDbMode } from "./config/db";
 import { seedDatabase } from "./seed/seedAll";
 import { globalRateLimiter } from "./middleware/rateLimiter";
 import { sanitizeInputs } from "./middleware/sanitize";
+import { uploadDir } from "./middleware/upload";
 import { errorHandler } from "./middleware/errorHandler";
 
 import authRoutes from "./routes/authRoutes";
@@ -111,7 +112,7 @@ export function createApp() {
   });
 
   // Serve uploaded local files safely
-  app.use("/uploads", express.static(path.resolve(process.cwd(), "uploads")));
+  app.use("/uploads", express.static(uploadDir));
 
   app.get("/api/health", (_req, res) => {
     res.json({

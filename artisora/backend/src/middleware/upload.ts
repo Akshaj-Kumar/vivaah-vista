@@ -4,10 +4,21 @@ import fs from "fs";
 import crypto from "crypto";
 import { AppError } from "./errorHandler";
 
-const uploadDir = path.resolve(process.cwd(), "uploads");
-if (!fs.existsSync(uploadDir)) {
-  fs.mkdirSync(uploadDir, { recursive: true });
+export const uploadDir = process.env.VERCEL
+  ? path.join("/tmp", "artisora-uploads")
+  : path.resolve(process.cwd(), "uploads");
+
+function ensureUploadDir() {
+  try {
+    if (!fs.existsSync(uploadDir)) {
+      fs.mkdirSync(uploadDir, { recursive: true });
+    }
+  } catch {
+    // Fallback safely in read-only environments
+  }
 }
+
+ensureUploadDir();
 
 const allowedMimeTypes = new Set([
   "image/jpeg",
@@ -36,7 +47,10 @@ const allowedExtensions = new Set([
 ]);
 
 const storage = multer.diskStorage({
-  destination: (_req, _file, cb) => cb(null, uploadDir),
+  destination: (_req, _file, cb) => {
+    ensureUploadDir();
+    cb(null, uploadDir);
+  },
   filename: (_req, file, cb) => {
     const ext = path.extname(file.originalname).toLowerCase();
     const unique = `${Date.now()}-${crypto.randomBytes(6).toString("hex")}${ext}`;
@@ -47,7 +61,7 @@ const storage = multer.diskStorage({
 export const uploadMiddleware = multer({
   storage,
   limits: {
-    fileSize: 25 * 1024 * 1024, // 25 MB for 3D GLB/GLTF models and short videos
+    fileSize: 25 * 1024 * 1024,
     files: 12,
   },
   fileFilter: (_req, file, cb) => {
