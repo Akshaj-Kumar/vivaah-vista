@@ -23,9 +23,11 @@ export async function connectDB(): Promise<void> {
   }
 
   if (env.enableMemoryDb || env.nodeEnv !== "production") {
-    const { MongoMemoryServer } = await import("mongodb-memory-server");
-    memoryServer = await MongoMemoryServer.create();
-    const uri = memoryServer.getUri();
+    // eslint-disable-next-line no-eval
+    const { MongoMemoryServer } = eval("require")("mongodb-memory-server") as typeof import("mongodb-memory-server");
+    const ms = await MongoMemoryServer.create();
+    memoryServer = ms;
+    const uri = ms.getUri();
     await mongoose.connect(uri, { dbName: "artisora" });
     isUsingInMemory = true;
     console.warn("[DB] MONGODB_URI not set. Running with local development MongoMemoryServer.");

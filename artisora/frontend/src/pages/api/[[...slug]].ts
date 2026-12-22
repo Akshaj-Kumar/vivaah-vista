@@ -1,5 +1,5 @@
 import type { NextApiRequest, NextApiResponse } from "next";
-import path from "node:path";
+import app from "../../../server-dist/app";
 
 export const config = {
   api: {
@@ -8,20 +8,7 @@ export const config = {
   },
 };
 
-let cachedApp: ((req: NextApiRequest, res: NextApiResponse) => unknown) | null = null;
-
-function getExpressApp() {
-  if (!cachedApp) {
-    const appPath = path.join(process.cwd(), "server-dist", "app.js");
-    // eslint-disable-next-line no-eval
-    const runtimeRequire = eval("require");
-    const mod = runtimeRequire(appPath);
-    cachedApp = mod.default || mod;
-  }
-  return cachedApp!;
-}
-
 export default function handler(req: NextApiRequest, res: NextApiResponse) {
-  const app = getExpressApp();
-  return app(req, res);
+  const expressApp = (app as any)?.default || app;
+  return expressApp(req, res);
 }
