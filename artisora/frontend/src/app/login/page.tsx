@@ -20,7 +20,7 @@ function LoginFormInner() {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    const verifyToken = sp.get("verifyToken");
+    const verifyToken = sp?.get("verifyToken");
     if (verifyToken) {
       api
         .post("/auth/verify-email", { token: verifyToken })

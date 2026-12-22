@@ -14,14 +14,14 @@ function ShopCatalogInner() {
   const searchParams = useSearchParams();
   const { currency } = useAppStore();
 
-  const [category, setCategory] = useState(searchParams.get("category") || "");
-  const [country, setCountry] = useState(searchParams.get("country") || "");
+  const [category, setCategory] = useState(searchParams?.get("category") || "");
+  const [country, setCountry] = useState(searchParams?.get("country") || "");
   const [material, setMaterial] = useState("");
   const [minRating, setMinRating] = useState("");
   const [inStock, setInStock] = useState(false);
-  const [sort, setSort] = useState(searchParams.get("sort") || "popular");
-  const [flag, setFlag] = useState(searchParams.get("flag") || "");
-  const [search, setSearch] = useState(searchParams.get("q") || "");
+  const [sort, setSort] = useState(searchParams?.get("sort") || "popular");
+  const [flag, setFlag] = useState(searchParams?.get("flag") || "");
+  const [search, setSearch] = useState(searchParams?.get("q") || "");
   const [page, setPage] = useState(1);
 
   const { data: meta } = useQuery({

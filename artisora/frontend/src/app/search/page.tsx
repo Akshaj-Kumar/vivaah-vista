@@ -11,7 +11,7 @@ import { api } from "@/lib/api";
 
 function SearchResultsInner() {
   const sp = useSearchParams();
-  const initialQ = sp.get("q") || "";
+  const initialQ = sp?.get("q") || "";
   const [query, setQuery] = useState(initialQ);
   const { currency } = useAppStore();
 

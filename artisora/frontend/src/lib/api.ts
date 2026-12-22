@@ -1,7 +1,9 @@
 import axios from "axios";
 
-export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5002/api";
-export const MEDIA_BASE_URL = API_BASE_URL.replace(/\/api\/?$/, "");
+export const API_BASE_URL =
+  process.env.NEXT_PUBLIC_API_URL ||
+  (process.env.NODE_ENV === "production" ? "/api" : "http://localhost:5002/api");
+export const MEDIA_BASE_URL = API_BASE_URL.startsWith("http") ? API_BASE_URL.replace(/\/api\/?$/, "") : "";
 
 export const api = axios.create({
   baseURL: API_BASE_URL,

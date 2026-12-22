@@ -14,6 +14,25 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   transpilePackages: ["three", "@react-three/fiber", "@react-three/drei"],
+  serverExternalPackages: [
+    "mongoose",
+    "express",
+    "pdfkit",
+    "bcryptjs",
+    "multer",
+    "nodemailer",
+    "razorpay",
+    "stripe",
+    "helmet",
+    "cors",
+    "morgan",
+    "cookie-parser",
+    "express-rate-limit",
+    "cloudinary",
+  ],
+  outputFileTracingIncludes: {
+    "/api/**": ["./server-dist/**/*"],
+  },
 };
 
 export default withNextIntl(nextConfig);

@@ -9,7 +9,7 @@ import { api } from "@/lib/api";
 
 function TrackOrderInner() {
   const sp = useSearchParams();
-  const [query, setQuery] = useState(sp.get("order") || sp.get("tracking") || "ART-2026-10042");
+  const [query, setQuery] = useState(sp?.get("order") || sp?.get("tracking") || "ART-2026-10042");
   const [submitted, setSubmitted] = useState(query);
 
   const { data, isLoading, error } = useQuery({

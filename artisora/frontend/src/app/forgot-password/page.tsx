@@ -8,7 +8,7 @@ import { api, extractErrorMessage } from "@/lib/api";
 
 function ForgotPasswordInner() {
   const sp = useSearchParams();
-  const urlToken = sp.get("token") || "";
+  const urlToken = sp?.get("token") || "";
   const [email, setEmail] = useState("");
   const [token, setToken] = useState(urlToken);
   const [password, setPassword] = useState("");
