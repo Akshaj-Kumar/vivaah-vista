@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "Le Monde du Fait Main" },
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "categories": "Catégories",
+    "artisans": "Artisans",
+    "countries": "Pays",
+    "newArrivals": "Nouveautés",
+    "bestSellers": "Meilleures Ventes",
+    "about": "À Propos",
+    "search": "Rechercher créations, matières...",
+    "account": "Compte",
+    "wishlist": "Favoris",
+    "cart": "Panier",
+    "sellWithUs": "Devenir Vendeur"
+  },
+  "hero": {
+    "badge": "Place de Marché Artisanale Internationale",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "Découvrez des trésors façonnés à la main par des maîtres artisans du monde entier.",
+    "exploreCta": "Explorer la Collection",
+    "sellerCta": "Devenir Vendeur"
+  },
+  "sections": {
+    "shopByCategory": "Parcourir par Catégorie",
+    "trendingWorldwide": "Tendances Mondiales",
+    "featuredCollections": "Collections Éditoriales",
+    "meetTheArtisans": "Rencontrer les Artisans",
+    "exploreByCountry": "Explorer par Pays",
+    "bestSellers": "Meilleures Ventes",
+    "newArrivals": "Nouvelles Arrivées",
+    "premiumCollections": "Collections Artisanales d'Exception",
+    "customerReviews": "Avis des Collectionneurs",
+    "globalStats": "Écosystème Artisanal Mondial",
+    "newsletterTitle": "Rejoignez le Journal des Collectionneurs",
+    "newsletterSubtitle": "Éditions numérotées et récits d'ateliers dans votre boîte mail."
+  },
+  "product": {
+    "addToCart": "Ajouter au Panier",
+    "added": "Ajouté",
+    "view3D": "Vue 3D & 360°",
+    "outOfStock": "Épuisé",
+    "inStock": "En Stock",
+    "origin": "Origine",
+    "material": "Matière",
+    "technique": "Savoir-Faire",
+    "dimensions": "Dimensions",
+    "productionTime": "Délai d'Atelier",
+    "basePriceNote": "Prix de Base Artisan"
+  },
+  "checkout": {
+    "title": "Paiement International",
+    "step1": "Informations",
+    "step2": "Adresse de Livraison",
+    "step3": "Mode de Livraison",
+    "step4": "Paiement",
+    "step5": "Récapitulatif",
+    "step6": "Confirmation",
+    "placeOrder": "Confirmer et Payer"
+  }
+}

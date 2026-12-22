@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "Die Welt der Handwerkskunst" },
+  "nav": {
+    "home": "Startseite",
+    "shop": "Shop",
+    "categories": "Kategorien",
+    "artisans": "Kunsthandwerker",
+    "countries": "Länder",
+    "newArrivals": "Neuheiten",
+    "bestSellers": "Bestseller",
+    "about": "Über Uns",
+    "search": "Kunsthandwerk, Materialien suchen...",
+    "account": "Konto",
+    "wishlist": "Wunschliste",
+    "cart": "Warenkorb",
+    "sellWithUs": "Verkäufer werden"
+  },
+  "hero": {
+    "badge": "Globaler Kunsthandwerk-Marktplatz",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "Entdecken Sie einzigartige handgefertigte Schätze von Meisterhandwerkern weltweit.",
+    "exploreCta": "Kollektion Entdecken",
+    "sellerCta": "Verkäufer werden"
+  },
+  "sections": {
+    "shopByCategory": "Nach Kategorie Einkaufen",
+    "trendingWorldwide": "Weltweit Angesagt",
+    "featuredCollections": "Kuratierte Kollektionen",
+    "meetTheArtisans": "Meisterhandwerker Entdecken",
+    "exploreByCountry": "Nach Land Entdecken",
+    "bestSellers": "Bestseller",
+    "newArrivals": "Neu Eingetroffen",
+    "premiumCollections": "Premium Handwerkskollektionen",
+    "customerReviews": "Sammlerstimmen",
+    "globalStats": "Globales Handwerksnetzwerk",
+    "newsletterTitle": "Collector Journal Abonnieren",
+    "newsletterSubtitle": "Limitierte Editionen und Werkstattberichte direkt erhalten."
+  },
+  "product": {
+    "addToCart": "In den Warenkorb",
+    "added": "Hinzugefügt",
+    "view3D": "3D & 360° Ansicht",
+    "outOfStock": "Ausverkauft",
+    "inStock": "Auf Lager",
+    "origin": "Herkunft",
+    "material": "Material",
+    "technique": "Technik",
+    "dimensions": "Maße",
+    "productionTime": "Fertigungszeit",
+    "basePriceNote": "Originalpreis des Kunsthandwerkers"
+  },
+  "checkout": {
+    "title": "Internationaler Checkout",
+    "step1": "Kundendaten",
+    "step2": "Lieferadresse",
+    "step3": "Versandart",
+    "step4": "Zahlungsart",
+    "step5": "Bestellprüfung",
+    "step6": "Bestätigung",
+    "placeOrder": "Sicher Bezahlen"
+  }
+}

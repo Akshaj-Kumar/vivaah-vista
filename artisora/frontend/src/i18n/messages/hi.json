@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "हस्तनिर्मित की दुनिया" },
+  "nav": {
+    "home": "होम",
+    "shop": "खरीदें",
+    "categories": "श्रेणियाँ",
+    "artisans": "कारीगरों को जानें",
+    "countries": "देशों के अनुसार",
+    "newArrivals": "नए संग्रह",
+    "bestSellers": "लोकप्रिय उत्पाद",
+    "about": "हमारे बारे में",
+    "search": "शिल्प, सामग्री, कारीगर खोजें...",
+    "account": "खाता",
+    "wishlist": "पसंद",
+    "cart": "बैग",
+    "sellWithUs": "विक्रेता बनें"
+  },
+  "hero": {
+    "badge": "वैश्विक बहु-विक्रेता हस्तशिल्प बाज़ार",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "दुनिया भर के प्रतिभाशाली कारीगरों से अद्वितीय हस्तनिर्मित कलाकृतियाँ खोजें।",
+    "exploreCta": "संग्रह देखें",
+    "sellerCta": "विक्रेता बनें"
+  },
+  "sections": {
+    "shopByCategory": "श्रेणी के अनुसार खरीदें",
+    "trendingWorldwide": "विश्व भर में चर्चित",
+    "featuredCollections": "विशेष संग्रह",
+    "meetTheArtisans": "कारीगरों से मिलें",
+    "exploreByCountry": "देश के अनुसार खोजें",
+    "bestSellers": "सर्वाधिक बिकने वाले",
+    "newArrivals": "नए आगमन",
+    "premiumCollections": "प्रीमियम हस्तनिर्मित संग्रह",
+    "customerReviews": "ग्राहकों के अनुभव",
+    "globalStats": "जीवंत वैश्विक शिल्प नेटवर्क",
+    "newsletterTitle": "संग्राहक पत्रिका से जुड़ें",
+    "newsletterSubtitle": "सीमित संस्करण और कारीगर कहानियाँ सीधे अपने इनबॉक्स में प्राप्त करें।"
+  },
+  "product": {
+    "addToCart": "बैग में जोड़ें",
+    "added": "बैग में जोड़ा गया",
+    "view3D": "3D और 360° दृश्य",
+    "outOfStock": "स्टॉक समाप्त",
+    "inStock": "उपलब्ध",
+    "origin": "उद्गम देश",
+    "material": "सामग्री",
+    "technique": "निर्माण तकनीक",
+    "dimensions": "आकार",
+    "productionTime": "निर्माण समय",
+    "basePriceNote": "कारीगर का मूल मूल्य"
+  },
+  "checkout": {
+    "title": "अंतर्राष्ट्रीय चेकआउट",
+    "step1": "ग्राहक जानकारी",
+    "step2": "शिपिंग पता",
+    "step3": "डिलीवरी विकल्प",
+    "step4": "भुगतान विधि",
+    "step5": "ऑर्डर समीक्षा",
+    "step6": "ऑर्डर पुष्टि",
+    "placeOrder": "सुरक्षित भुगतान करें"
+  }
+}

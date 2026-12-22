@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "手作艺术的世界" },
+  "nav": {
+    "home": "首页",
+    "shop": "精选商城",
+    "categories": "工艺分类",
+    "artisans": "探索匠人",
+    "countries": "探索国家",
+    "newArrivals": "新品上市",
+    "bestSellers": "热销臻品",
+    "about": "关于我们",
+    "search": "搜索手工艺品、材质、匠人...",
+    "account": "账户",
+    "wishlist": "心愿单",
+    "cart": "购物袋",
+    "sellWithUs": "成为入驻匠人"
+  },
+  "hero": {
+    "badge": "全球多商户手工艺品平台",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "探索来自世界各地杰出匠人的独特手工艺术珍品。",
+    "exploreCta": "探索系列",
+    "sellerCta": "成为卖家"
+  },
+  "sections": {
+    "shopByCategory": "按分类选购",
+    "trendingWorldwide": "全球热潮",
+    "featuredCollections": "精选专题系列",
+    "meetTheArtisans": "走近匠人",
+    "exploreByCountry": "按国家探索",
+    "bestSellers": "热销榜单",
+    "newArrivals": "最新到达",
+    "premiumCollections": "典藏手工系列",
+    "customerReviews": "藏家评价",
+    "globalStats": "全球匠心生态",
+    "newsletterTitle": "订阅藏家期刊",
+    "newsletterSubtitle": "抢先获取限量手工作品与工坊故事。"
+  },
+  "product": {
+    "addToCart": "加入购物袋",
+    "added": "已加入",
+    "view3D": "3D 与 360° 鉴赏",
+    "outOfStock": "已售罄",
+    "inStock": "现货",
+    "origin": "产地",
+    "material": "材质",
+    "technique": "制作工艺",
+    "dimensions": "尺寸",
+    "productionTime": "工坊制作周期",
+    "basePriceNote": "匠人原始定价"
+  },
+  "checkout": {
+    "title": "全球安全结账",
+    "step1": "客户信息",
+    "step2": "收货地址",
+    "step3": "配送方式",
+    "step4": "支付方式",
+    "step5": "订单核对",
+    "step6": "订单确认",
+    "placeOrder": "确认并安全支付"
+  }
+}

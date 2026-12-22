@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "The World of Handmade" },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "categories": "Categories",
+    "artisans": "Explore Artisans",
+    "countries": "Explore Countries",
+    "newArrivals": "New Arrivals",
+    "bestSellers": "Best Sellers",
+    "about": "About Us",
+    "search": "Search crafts, materials, artisans...",
+    "account": "Account",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "sellWithUs": "Become a Seller"
+  },
+  "hero": {
+    "badge": "Global Multi-Vendor Handicraft Marketplace",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "Explore unique handcrafted treasures from talented artisans across the world.",
+    "exploreCta": "Explore Collection",
+    "sellerCta": "Become a Seller"
+  },
+  "sections": {
+    "shopByCategory": "Shop by Category",
+    "trendingWorldwide": "Trending Worldwide",
+    "featuredCollections": "Featured Collections",
+    "meetTheArtisans": "Meet the Artisans",
+    "exploreByCountry": "Explore by Country",
+    "bestSellers": "Best Sellers",
+    "newArrivals": "New Arrivals",
+    "premiumCollections": "Premium Handmade Collections",
+    "customerReviews": "Collector Voices",
+    "globalStats": "A Living Global Craft Ecosystem",
+    "newsletterTitle": "Join the Collector Journal",
+    "newsletterSubtitle": "Receive private releases, artisan studio essays, and early access to numbered craft editions."
+  },
+  "product": {
+    "addToCart": "Add to Bag",
+    "added": "Added to Bag",
+    "view3D": "Interactive 3D & 360°",
+    "outOfStock": "Sold Out",
+    "inStock": "In Stock",
+    "origin": "Origin",
+    "material": "Material",
+    "technique": "Crafting Technique",
+    "dimensions": "Dimensions",
+    "productionTime": "Atelier Lead Time",
+    "basePriceNote": "Artisan Base Price"
+  },
+  "checkout": {
+    "title": "International Checkout",
+    "step1": "Customer Information",
+    "step2": "Shipping Address",
+    "step3": "Delivery Method",
+    "step4": "Payment Method",
+    "step5": "Order Review",
+    "step6": "Order Confirmation",
+    "placeOrder": "Confirm & Pay Securely"
+  }
+}

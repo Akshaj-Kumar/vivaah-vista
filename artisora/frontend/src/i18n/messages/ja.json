@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "手仕事の世界" },
+  "nav": {
+    "home": "ホーム",
+    "shop": "ショップ",
+    "categories": "カテゴリー",
+    "artisans": "職人を探す",
+    "countries": "国別コレクション",
+    "newArrivals": "新着作品",
+    "bestSellers": "ベストセラー",
+    "about": "私たちについて",
+    "search": "工芸品、素材、職人を検索...",
+    "account": "アカウント",
+    "wishlist": "お気に入り",
+    "cart": "カート",
+    "sellWithUs": "出品者になる"
+  },
+  "hero": {
+    "badge": "グローバル伝統工芸マーケットプレイス",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "世界中の熟練職人による唯一無二の手仕事コレクションをご堪能ください。",
+    "exploreCta": "コレクションを見る",
+    "sellerCta": "出品者として参加"
+  },
+  "sections": {
+    "shopByCategory": "カテゴリーから探す",
+    "trendingWorldwide": "世界で注目",
+    "featuredCollections": "厳選コレクション",
+    "meetTheArtisans": "職人との出会い",
+    "exploreByCountry": "国別で探す",
+    "bestSellers": "ベストセラー",
+    "newArrivals": "新着アイテム",
+    "premiumCollections": "プレミアム工芸品",
+    "customerReviews": "コレクターの声",
+    "globalStats": "世界の職人ネットワーク",
+    "newsletterTitle": "コレクターズ・ジャーナル",
+    "newsletterSubtitle": "限定作品や工房の物語をお届けします。"
+  },
+  "product": {
+    "addToCart": "バッグに追加",
+    "added": "追加しました",
+    "view3D": "3D & 360° ビュー",
+    "outOfStock": "在庫切れ",
+    "inStock": "在庫あり",
+    "origin": "原産国",
+    "material": "素材",
+    "technique": "伝統技法",
+    "dimensions": "寸法",
+    "productionTime": "制作期間",
+    "basePriceNote": "職人設定基準価格"
+  },
+  "checkout": {
+    "title": "国際チェックアウト",
+    "step1": "お客様情報",
+    "step2": "配送先住所",
+    "step3": "配送方法",
+    "step4": "お支払い方法",
+    "step5": "注文確認",
+    "step6": "注文完了",
+    "placeOrder": "確定して安全に支払う"
+  }
+}

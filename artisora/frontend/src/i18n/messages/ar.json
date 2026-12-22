@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "عالم الصناعات اليدوية" },
+  "nav": {
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "categories": "الفئات",
+    "artisans": "اكتشف الحرفيين",
+    "countries": "تصفح حسب البلد",
+    "newArrivals": "وصل حديثاً",
+    "bestSellers": "الأكثر مبيعاً",
+    "about": "من نحن",
+    "search": "ابحث عن الحرف، المواد، الحرفيين...",
+    "account": "الحساب",
+    "wishlist": "المفضلة",
+    "cart": "السلة",
+    "sellWithUs": "كن بائعاً"
+  },
+  "hero": {
+    "badge": "سوق عالمي للحرف اليدوية الفاخرة",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "اكتشف كنوزاً مصنوعة يدوياً بأيدي أمهر الحرفيين من مختلف أنحاء العالم.",
+    "exploreCta": "استكشف المجموعة",
+    "sellerCta": "انضم كبائع"
+  },
+  "sections": {
+    "shopByCategory": "تسوق حسب الفئة",
+    "trendingWorldwide": "الرائج عالمياً",
+    "featuredCollections": "مجموعات مختارة",
+    "meetTheArtisans": "تعرف على الحرفيين",
+    "exploreByCountry": "استكشف حسب البلد",
+    "bestSellers": "الأكثر مبيعاً",
+    "newArrivals": "أحدث الإبداعات",
+    "premiumCollections": "مجموعات حرفية فاخرة",
+    "customerReviews": "آراء المقتنين",
+    "globalStats": "شبكة الحرف العالمية",
+    "newsletterTitle": "اشترك في مجلة المقتنين",
+    "newsletterSubtitle": "احصل على إصدارات محدودة وقصص الورش الحرفية."
+  },
+  "product": {
+    "addToCart": "أضف إلى الحقيبة",
+    "added": "تمت الإضافة",
+    "view3D": "عرض ثلاثي الأبعاد 360°",
+    "outOfStock": "نفد المخزون",
+    "inStock": "متوفر",
+    "origin": "بلد المنشأ",
+    "material": "الخامة",
+    "technique": "التقنية الحرفية",
+    "dimensions": "الأبعاد",
+    "productionTime": "مدة التنفيذ",
+    "basePriceNote": "السعر الأساسي للحرفي"
+  },
+  "checkout": {
+    "title": "إتمام الطلب الدولي",
+    "step1": "بيانات العميل",
+    "step2": "عنوان الشحن",
+    "step3": "طريقة التوصيل",
+    "step4": "طريقة الدفع",
+    "step5": "مراجعة الطلب",
+    "step6": "تأكيد الطلب",
+    "placeOrder": "تأكيد والدفع بأمان"
+  }
+}

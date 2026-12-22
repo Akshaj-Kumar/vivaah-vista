@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "O Mundo do Feito à Mão" },
+  "nav": {
+    "home": "Início",
+    "shop": "Loja",
+    "categories": "Categorias",
+    "artisans": "Artesãos",
+    "countries": "Países",
+    "newArrivals": "Novidades",
+    "bestSellers": "Mais Vendidos",
+    "about": "Sobre Nós",
+    "search": "Buscar artesanato, materiais...",
+    "account": "Conta",
+    "wishlist": "Favoritos",
+    "cart": "Sacola",
+    "sellWithUs": "Seja um Vendedor"
+  },
+  "hero": {
+    "badge": "Marketplace Global de Artesanato",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "Explore tesouros artesanais únicos criados por mestres artesãos do mundo todo.",
+    "exploreCta": "Explorar Coleção",
+    "sellerCta": "Seja um Vendedor"
+  },
+  "sections": {
+    "shopByCategory": "Comprar por Categoria",
+    "trendingWorldwide": "Tendências Globais",
+    "featuredCollections": "Coleções em Destaque",
+    "meetTheArtisans": "Conheça os Artesãos",
+    "exploreByCountry": "Explorar por País",
+    "bestSellers": "Mais Vendidos",
+    "newArrivals": "Lançamentos",
+    "premiumCollections": "Coleções Artesanais Premium",
+    "customerReviews": "Vozes dos Colecionadores",
+    "globalStats": "Ecossistema Artesanal Global",
+    "newsletterTitle": "Assine o Diário do Colecionador",
+    "newsletterSubtitle": "Receba lançamentos exclusivos e histórias de ateliês."
+  },
+  "product": {
+    "addToCart": "Adicionar à Sacola",
+    "added": "Adicionado",
+    "view3D": "Visão 3D & 360°",
+    "outOfStock": "Esgotado",
+    "inStock": "Em Estoque",
+    "origin": "Origem",
+    "material": "Material",
+    "technique": "Técnica",
+    "dimensions": "Dimensões",
+    "productionTime": "Prazo de Ateliê",
+    "basePriceNote": "Preço Base do Artesão"
+  },
+  "checkout": {
+    "title": "Checkout Internacional",
+    "step1": "Informações",
+    "step2": "Endereço de Entrega",
+    "step3": "Método de Entrega",
+    "step4": "Pagamento",
+    "step5": "Revisão do Pedido",
+    "step6": "Confirmação",
+    "placeOrder": "Confirmar e Pagar"
+  }
+}

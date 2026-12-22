@@ -1,0 +1,62 @@
+{
+  "brand": { "name": "ARTISORA", "tagline": "El Mundo de lo Hecho a Mano" },
+  "nav": {
+    "home": "Inicio",
+    "shop": "Tienda",
+    "categories": "Categorías",
+    "artisans": "Explorar Artesanos",
+    "countries": "Explorar Países",
+    "newArrivals": "Novedades",
+    "bestSellers": "Más Vendidos",
+    "about": "Sobre Nosotros",
+    "search": "Buscar artesanías, materiales...",
+    "account": "Cuenta",
+    "wishlist": "Lista de Deseos",
+    "cart": "Carrito",
+    "sellWithUs": "Vender en Artisora"
+  },
+  "hero": {
+    "badge": "Mercado Global de Artesanía",
+    "headline": "Discover the Art of Handmade.",
+    "subheading": "Explora tesoros artesanales únicos de creadores talentosos de todo el mundo.",
+    "exploreCta": "Explorar Colección",
+    "sellerCta": "Conviértete en Vendedor"
+  },
+  "sections": {
+    "shopByCategory": "Comprar por Categoría",
+    "trendingWorldwide": "Tendencia Mundial",
+    "featuredCollections": "Colecciones Destacadas",
+    "meetTheArtisans": "Conoce a los Artesanos",
+    "exploreByCountry": "Explorar por País",
+    "bestSellers": "Más Vendidos",
+    "newArrivals": "Recién Llegados",
+    "premiumCollections": "Colecciones Artesanales Premium",
+    "customerReviews": "Reseñas de Coleccionistas",
+    "globalStats": "Ecosistema Artesanal Global",
+    "newsletterTitle": "Únete al Diario del Coleccionista",
+    "newsletterSubtitle": "Recibe lanzamientos exclusivos e historias de talleres."
+  },
+  "product": {
+    "addToCart": "Añadir a la Bolsa",
+    "added": "Añadido",
+    "view3D": "Vista 3D y 360°",
+    "outOfStock": "Agotado",
+    "inStock": "Disponible",
+    "origin": "Origen",
+    "material": "Material",
+    "technique": "Técnica",
+    "dimensions": "Dimensiones",
+    "productionTime": "Tiempo de Taller",
+    "basePriceNote": "Precio Base del Artesano"
+  },
+  "checkout": {
+    "title": "Pago Internacional",
+    "step1": "Información",
+    "step2": "Dirección de Envío",
+    "step3": "Método de Envío",
+    "step4": "Método de Pago",
+    "step5": "Revisión",
+    "step6": "Confirmación",
+    "placeOrder": "Confirmar y Pagar"
+  }
+}
